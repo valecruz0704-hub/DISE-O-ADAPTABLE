@@ -1,0 +1,103 @@
+/*estilos del celular y globales*/
+body{
+    margin: 0;
+}
+.cabezote{
+    background-color: lightgrey;
+    padding: 16px;
+}
+.contenedor h2{
+    text-align: center;
+    color:aquamarine;
+    margin: 0;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.bmenu ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.bmenu li a{
+    text-decoration: none;
+    display: block; /*la zona sensible ocupa todo el ancho de la pantalla*/
+    padding: 10px;
+    border: solid 1px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: blueviolet;
+
+}
+
+.info{
+    padding: 40px 0;
+}
+
+.info .contenedor{
+    width: 95%;
+    margin: auto;
+}
+.cajita{
+    background-color: aquamarine;
+    width: 80%;
+    margin: 24px auto;
+    padding: 8px;
+    aspect-ratio: 1/1;
+}
+.cajita:nth-child(odd){
+    background-color: rebeccapurple;
+}
+
+
+
+
+
+/*ESTILOS TABLET*/
+/*menu horizontal. VOLVER A ESCRIBIR LOS ESTILOS PERO ADAPTANDALO A TABLET. */
+
+@media screen and (min-width: 768px) /*medida estandar tablet*/{
+    .cabezote {
+        background-color: magenta;
+    }
+    .bmenu ul{
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem ;
+    }
+    .bmenu ul li a{
+        border-bottom: none;
+    }
+
+    .caja{
+        display: flex;  
+    }
+
+}
+
+
+
+/*ESTILOS PARA COMPU*/
+
+@media screen and (min-width: 1024px) {
+    .cabezote .contenedor{
+        display: flex;
+    }
+    .contenedor{
+        width: 70%;
+        margin: auto;
+        justify-content: space-between;
+    }
+    .bmenu{
+        margin: 0;
+    }
+    .cajita{
+        width: 30%;
+    }
+    .cajita:nth-last-child(4){
+        display: none;
+    }
+    .cajita:nth-last-child(3){
+        order: -1;
+    }
+}
